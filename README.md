@@ -1,0 +1,1 @@
+Olá! Este é um projeto de browser desenvolvido pelo grupo Winx do curso Redes de Computadores - IFPB, utilizando a linguagem Python e os conceitos de Programação Orientada a Objetos (POO) e Estrutura de Dados. O grupo é composto por: André Lucas, Carlos Kauan, Gabriel Terredor e Jyan Ledson, em ordem alfabética.
